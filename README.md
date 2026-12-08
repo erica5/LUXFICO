@@ -1,6 +1,6 @@
 # LUXFICO analysis scripts
 
-R scripts for the human crossover study (high-fiber vs low-fiber diets): 16S and
+R scripts for the LUXFICO human crossover study (Luxembourgish Fiber Cohort, NCT04352231): 16S and
 metagenomic analyses, CAZyme/sulfatase profiles, stool and serum/plasma markers,
 mouse and culture experiments, CyTOF, and PERMANOVA power analysis.
 
