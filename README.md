@@ -63,4 +63,4 @@ The supplementary tables are available at [ADD LINK / DOI]. CyTOF data are on Ze
 
 ## Citation and licence
 
-[ADD CITATION] -- [ADD LICENCE, e.g. MIT for code]
+[ADD CITATION]
