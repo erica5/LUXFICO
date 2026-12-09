@@ -16,7 +16,7 @@ mouse and culture experiments, CyTOF, and PERMANOVA power analysis.
    | `workbook_file` | all scripts | full path to the supplementary tables workbook (Excel) |
    | `output_root` | all scripts | results folder (default: `R_output` next to the workbook) |
    | `distance_matrix_dir` | 01 | folder with `dist_bray.csv`, `dist_unifrac.csv`, `dist_wunifrac.csv` |
-   | `cytof_data_dir` | 07 | folder for the CyTOF files from Zenodo ([record 15828665](https://doi.org/10.5281/zenodo.15828665)|
+   | `cytof_data_dir` | 07 | folder for the CyTOF files from Zenodo ([record 15828665](https://doi.org/10.5281/zenodo.15828665))|
 
    `config.R` is listed in `.gitignore`, so your local paths are never committed.
 3. **Run each script from this folder** (open the folder as an RStudio project,
