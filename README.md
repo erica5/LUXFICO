@@ -1,6 +1,6 @@
 # LUXFICO analysis scripts
 
-R scripts for the LUXFICO human crossover study (Luxembourgish Fiber Cohort, NCT04352231): 16S and
+R scripts for the LUXFICO human crossover study (Luxembourgish Fiber Cohort, [NCT04352231](https://clinicaltrials.gov/study/NCT04352231)): 16S and
 metagenomic analyses, CAZyme/sulfatase profiles, stool and serum/plasma markers,
 mouse and culture experiments, CyTOF, and PERMANOVA power analysis.
 
@@ -16,7 +16,7 @@ mouse and culture experiments, CyTOF, and PERMANOVA power analysis.
    | `workbook_file` | all scripts | full path to the supplementary tables workbook (Excel) |
    | `output_root` | all scripts | results folder (default: `R_output` next to the workbook) |
    | `distance_matrix_dir` | 01 | folder with `dist_bray.csv`, `dist_unifrac.csv`, `dist_wunifrac.csv` |
-   | `cytof_data_dir` | 07 | folder for the CyTOF files from Zenodo (record 15828665) |
+   | `cytof_data_dir` | 07 | folder for the CyTOF files from Zenodo ([record 15828665](https://doi.org/10.5281/zenodo.15828665)|
 
    `config.R` is listed in `.gitignore`, so your local paths are never committed.
 3. **Run each script from this folder** (open the folder as an RStudio project,
@@ -31,8 +31,8 @@ mouse and culture experiments, CyTOF, and PERMANOVA power analysis.
 | `02_metagenome_taxa.R` | metagenomic taxa, diversity, PERMANOVA, MaAsLin3 |
 | `03_metagenome_cazy.R` | CAZyme and sulfatase (Cayman, SulfAtlas) profiles |
 | `04_other_markers_BDL_sens.R` | stool, serum/plasma and metabolite markers; detection-limit sensitivity analyses; correlations and heatmaps |
-| `05_mouse_experiment.R` | IL10 knockout mouse experiment |
-| `06_culture_transcriptome.R` | culture RNA-seq (DESeq2) |
+| `05_mouse_experiment.R` | IL10 knockout gnotobiotic mouse experiment |
+| `06_culture_transcriptome.R` | M. torques culture RNA-seq (DESeq2) |
 | `07_cytof.R` | CyTOF immune profiles |
 | `08_permanova_post_hoc_power.R` | Monte Carlo power analysis of the HF vs LF crossover PERMANOVA (16S) |
 
@@ -59,7 +59,7 @@ written by script 06 and can be generated for the others.
 ## Data availability
 
 The supplementary tables are available at [ADD LINK / DOI]. CyTOF data are on Zenodo
-(record 15828665). No participant-level data are stored in this repository.
+([record 15828665](https://doi.org/10.5281/zenodo.15828665). 
 
 ## Citation and licence
 
