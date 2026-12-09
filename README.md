@@ -59,8 +59,8 @@ written by script 06 and can be generated for the others.
 ## Data availability
 
 The supplementary tables are available at [ADD LINK / DOI]. CyTOF data are on Zenodo
-([record 15828665](https://doi.org/10.5281/zenodo.15828665). 
+([record 15828665](https://doi.org/10.5281/zenodo.15828665)). 
 
-## Citation and licence
+## Citation
 
 [ADD CITATION]
